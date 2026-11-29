@@ -39,7 +39,8 @@ input[type=file]{padding:10px;background:#f7f8fb}.hint{font-size:.8rem;color:#5a
 <form id="f" novalidate>
 <label for="n">Nome e cognome</label><input id="n" autocomplete="name" required>
 <label for="e">Nome del CAF, patronato, sindacato o agenzia</label><input id="e" autocomplete="organization" required>
-<label for="t">Tipo</label><select id="t"><option>CAF</option><option>Patronato</option><option>Sindacato</option><option>Agenzia</option><option>Altro</option></select>
+<label for="t">Tipo</label><select id="t" required><option value="">Scegli...</option><option>CAF</option><option>Patronato</option><option>Sindacato</option><option>Agenzia</option><option>Altro</option></select>
+<label for="q">Quando vuoi iniziare?</label><select id="q" required><option value="">Scegli...</option><option>Subito</option><option>Tra 1-2 mesi</option><option>Mi sto informando</option></select>
 <label for="c">Città e provincia</label><input id="c" autocomplete="address-level2" required>
 <label for="p">Telefono</label><input id="p" type="tel" inputmode="tel" autocomplete="tel" required>
 <label for="m">Email</label><input id="m" type="email" autocomplete="email" required>
@@ -59,10 +60,11 @@ function leggiFile(inp){return new Promise(function(ok,ko){var f=inp.files&&inp.
 function invia(d,b,er,box,grazie){b.disabled=true;er.textContent='Invio in corso... (può richiedere qualche secondo)';fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(r){if(r&&r.ok){box.innerHTML=grazie;if(window.qtrack)qtrack('Lead',{content_name:d.tipo})}else{b.disabled=false;er.textContent=(r&&r.errore)||'Invio non riuscito. Riprova.'}}).catch(function(){b.disabled=false;er.textContent='Connessione non riuscita. Riprova oppure chiama il Numero Verde 800 598 033.'})}
 document.getElementById('f').onsubmit=function(ev){ev.preventDefault();var g=function(i){return (document.getElementById(i).value||'').trim()},er=document.getElementById('er'),b=document.getElementById('go');
 if(!g('n')||!g('e')||!g('c')){er.textContent='Compila nome, ente e città.';return}
+if(!g('t')||!g('q')){er.textContent='Scegli il tipo di attività e quando vuoi iniziare.';return}
 if(g('p').replace(/\D/g,'').length<9){er.textContent='Scrivi un numero di telefono valido.';return}
 if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(g('m'))){er.textContent='Scrivi un indirizzo email valido.';return}
 if(!document.getElementById('k').checked){er.textContent='Per essere ricontattato serve il consenso.';return}
-(function(){invia({action:'candidatura',tipo:'partner',nome:g('n'),ente:g('e'),tipoEnte:g('t'),citta:g('c'),telefono:g('p'),email:g('m'),consenso:true,canale:DA||'pagina'},b,er,document.getElementById('box'),'<h2>Grazie!</h2><div class="ok">Abbiamo ricevuto la tua candidatura. Ti chiamiamo a breve per spiegarti tutto e fissare un colloquio; poi ti mandiamo un\'email di riepilogo.</div>')})()};</script><script>
+(function(){invia({action:'candidatura',tipo:'partner',nome:g('n'),ente:g('e'),tipoEnte:g('t'),quando:g('q'),citta:g('c'),telefono:g('p'),email:g('m'),consenso:true,canale:DA||'pagina'},b,er,document.getElementById('box'),'<h2>Grazie!</h2><div class="ok">Abbiamo ricevuto la tua candidatura. Ti chiamiamo a breve per spiegarti tutto e fissare un colloquio; poi ti mandiamo un\'email di riepilogo.</div>')})()};</script><script>
 (function(){var PX="1436930210008456";
 var TT="DBRDUTRC77UFHI4PLHB0",TTM={Lead:'SubmitForm',CompleteRegistration:'CompleteRegistration'};
 window.qtrack=function(ev,p){try{if(PX&&window.fbq)fbq('track',ev,p||{})}catch(e){}try{if(TT&&window.ttq&&window.ttq.track)ttq.track(TTM[ev]||ev,p||{})}catch(e){}};
