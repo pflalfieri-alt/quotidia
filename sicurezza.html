@@ -250,69 +250,1195 @@ footer a{color:inherit}
 <!-- BASE NORMATIVA E LISTINO: aggiornare solo questo blocco quando cambiano norme o prezzi -->
 <script id="dati" type="application/json">
 {
-"aggiornato":"26/11/2026",
-"changelog":[
- "26/11/2026 – Prima versione: Accordo Stato-Regioni 17/04/2025 (in vigore dal 24/05/2025, transitorio finito a maggio 2026), DL 159/2025 conv. L. 198/2025, L. 34/2026 (legge PMI), DM 1-2-3/9/2021, DM 388/2003, listino shop al 26/11/2026."
-],
-"rischio_ore":{"basso":4,"medio":8,"alto":12},
-"prezzi":{
- "lav_basso":99,"lav_medio":109,"lav_alto":119,
- "preposto":110,"dirigente":60,"datore":60,"datore_cantieri":140,"dl_rspp":170,
- "ai1":170,"ai2":220,"ai3":350,"psA":250,"psBC":260,
- "haccp":40,"diiso":105,"vdt":60,"mmc":60,"stress":60,"microclima":60,"blsd":95,
- "agg_lav":70,"agg_prep":100,"agg_dir":30,"agg_ai1":85,"agg_ai2":110,"agg_ai3":270,"agg_psA":125,"agg_psBC":130,"agg_rls15":100,"agg_rls50":100,"agg_rlsOltre":120,"agg_dl_basso":50,"agg_dl_medio":60,"agg_dl_alto":70
-},
-"patentini":[
- {"k":"muletto","n":"Carrelli elevatori (muletto)","ore":12,"p":150,"agg":52},
- {"k":"telescopici","n":"Carrelli industriali, telescopici e rotativi","ore":16,"p":151,"agg":52},
- {"k":"ple","n":"PLE con e senza stabilizzatori","ore":10,"p":101,"agg":52},
- {"k":"ple_stab","n":"PLE su stabilizzatori","ore":8,"p":83,"agg":52},
- {"k":"gru_auto","n":"Gru per autocarro","ore":12,"p":139,"agg":63},
- {"k":"gru_mob","n":"Gru mobili","ore":14,"p":137,"agg":52},
- {"k":"trattori","n":"Trattori agricoli o forestali a ruote","ore":8,"p":83,"agg":52},
- {"k":"escavatori","n":"Escavatori, caricatori frontali e terne","ore":16,"p":174,"agg":60},
- {"k":"pompe","n":"Pompe per calcestruzzo","ore":14,"p":158,"agg":60}
-],
-"sconti_gruppo":[[5,10,5],[11,20,10],[21,99999,15]],
-"sanzioni":{
- "dvr":"Arresto da 3 a 6 mesi o ammenda da 3.559,60 a 9.112,57 €",
- "rspp":"Arresto da 3 a 6 mesi o ammenda da 3.559,60 a 9.112,57 €",
- "dvr_incompleto":"Ammenda da 2.847,69 a 5.695,36 € (mancano misure, DPI, programma, mansioni a rischio); da 1.423,83 a 2.847,69 € per altre carenze o aggiornamento tardivo",
- "formazione":"Arresto da 2 a 4 mesi o ammenda da 1.708,61 a 7.403,96 €; importo raddoppiato se riguarda più di 5 lavoratori, triplicato oltre 10",
- "mc":"Arresto da 2 a 4 mesi o ammenda da 1.708,61 a 7.403,96 €",
- "dpi":"Arresto da 2 a 4 mesi o ammenda da 1.708,61 a 7.403,96 €",
- "rls_inail":"Sanzione amministrativa da 71,19 a 355,96 € per mancata comunicazione del nominativo RLS all'INAIL",
- "patente":"Lavorare in cantiere senza patente a crediti o con meno di 15 crediti: sanzione minima 12.000 € (dal 2026) ed esclusione dai lavori",
- "infortuni":"Denuncia di infortunio INAIL omessa o tardiva: sanzione amministrativa da 683,11 a 2.732,46 €"
-},
-"catalogo":[{"k": "293428", "n": "Aggiornamento HACCP alimentaristi categoria A e B – Regione Calabria", "p": 40.0, "g": "Aggiornamenti"}, {"k": "293426", "n": "Aggiornamento R.L.S. – aziende con più di 50 lavoratori", "p": 120.0, "g": "Aggiornamenti"}, {"k": "293424", "n": "Aggiornamento R.L.S. – aziende da 1 a 15 lavoratori", "p": 100.0, "g": "Aggiornamenti"}, {"k": "293425", "n": "Aggiornamento R.L.S. – aziende da 15 a 50 lavoratori", "p": 100.0, "g": "Aggiornamenti"}, {"k": "293415", "n": "Aggiornamento R.S.P.P. datore di lavoro – rischio alto", "p": 70.0, "g": "Aggiornamenti"}, {"k": "293416", "n": "Aggiornamento R.S.P.P. datore di lavoro – rischio basso", "p": 50.0, "g": "Aggiornamenti"}, {"k": "293417", "n": "Aggiornamento R.S.P.P. datore di lavoro – rischio medio", "p": 60.0, "g": "Aggiornamenti"}, {"k": "293410", "n": "Aggiornamento addetto al primo soccorso – gruppo A", "p": 125.0, "g": "Aggiornamenti"}, {"k": "293411", "n": "Aggiornamento addetto al primo soccorso – gruppo B-C", "p": 130.0, "g": "Aggiornamenti"}, {"k": "293412", "n": "Aggiornamento addetto antincendio – livello 1", "p": 85.0, "g": "Aggiornamenti"}, {"k": "293413", "n": "Aggiornamento addetto antincendio – livello 2", "p": 110.0, "g": "Aggiornamenti"}, {"k": "293414", "n": "Aggiornamento addetto antincendio – livello 3", "p": 270.0, "g": "Aggiornamenti"}, {"k": "293418", "n": "Aggiornamento dirigenti", "p": 30.0, "g": "Aggiornamenti"}, {"k": "293419", "n": "Aggiornamento formatori sicurezza sul lavoro (aree tematiche 1, 2 e 3)", "p": 80.0, "g": "Aggiornamenti"}, {"k": "293421", "n": "Aggiornamento formazione lavoratori – rischio alto", "p": 70.0, "g": "Aggiornamenti"}, {"k": "293422", "n": "Aggiornamento formazione lavoratori – rischio basso", "p": 70.0, "g": "Aggiornamenti"}, {"k": "293423", "n": "Aggiornamento formazione lavoratori – rischio medio", "p": 70.0, "g": "Aggiornamenti"}, {"k": "295355", "n": "Aggiornamento patentino PLE – piattaforme di lavoro mobili elevabili con e senza stabilizzatori", "p": 52.0, "g": "Aggiornamenti"}, {"k": "295357", "n": "Aggiornamento patentino PLE – piattaforme su stabilizzatori", "p": 52.0, "g": "Aggiornamenti"}, {"k": "295351", "n": "Aggiornamento patentino carrelli elevatori (muletto) – carrelli industriali semoventi", "p": 52.0, "g": "Aggiornamenti"}, {"k": "295353", "n": "Aggiornamento patentino carrelli elevatori – industriali, telescopici e rotativi", "p": 52.0, "g": "Aggiornamenti"}, {"k": "295365", "n": "Aggiornamento patentino escavatori idraulici, caricatori frontali e terne", "p": 60.0, "g": "Aggiornamenti"}, {"k": "295361", "n": "Aggiornamento patentino gru mobili autocarrate e semoventi", "p": 52.0, "g": "Aggiornamenti"}, {"k": "295359", "n": "Aggiornamento patentino gru per autocarro", "p": 63.0, "g": "Aggiornamenti"}, {"k": "295367", "n": "Aggiornamento patentino pompe per calcestruzzo", "p": 60.0, "g": "Aggiornamenti"}, {"k": "295363", "n": "Aggiornamento patentino trattori agricoli o forestali a ruote", "p": 52.0, "g": "Aggiornamenti"}, {"k": "293427", "n": "Aggiornamento preposti", "p": 100.0, "g": "Aggiornamenti"}, {"k": "293420", "n": "Aggiornamento uso sicuro dei diisocianati", "p": 50.0, "g": "Aggiornamenti"}, {"k": "293405", "n": "Addetto al primo soccorso – gruppo A", "p": 250.0, "g": "Antincendio, primo soccorso e BLSD"}, {"k": "293406", "n": "Addetto al primo soccorso – gruppo B-C", "p": 260.0, "g": "Antincendio, primo soccorso e BLSD"}, {"k": "293407", "n": "Addetto antincendio – livello 1 (ex rischio basso)", "p": 170.0, "g": "Antincendio, primo soccorso e BLSD"}, {"k": "293408", "n": "Addetto antincendio – livello 2 (ex rischio medio)", "p": 220.0, "g": "Antincendio, primo soccorso e BLSD"}, {"k": "293409", "n": "Addetto antincendio – livello 3 (ex rischio alto)", "p": 350.0, "g": "Antincendio, primo soccorso e BLSD"}, {"k": "295420", "n": "BLSD adulto e pediatrico (rianimazione e defibrillatore)", "p": 95.0, "g": "Antincendio, primo soccorso e BLSD"}, {"k": "293377", "n": "Corso di formazione dei lavoratori rischio specifico (microclima)", "p": 60.0, "g": "Corsi sicurezza"}, {"k": "293376", "n": "Corso di formazione dei lavoratori rischio specifico (movimentazione manuale dei carichi)", "p": 60.0, "g": "Corsi sicurezza"}, {"k": "293378", "n": "Corso di formazione dei lavoratori rischio specifico – addetto al videoterminale", "p": 60.0, "g": "Corsi sicurezza"}, {"k": "293381", "n": "Corso di formazione dei lavoratori specifica – settore rischio alto", "p": 80.0, "g": "Corsi sicurezza"}, {"k": "293382", "n": "Corso di formazione dei lavoratori specifica – settore rischio medio", "p": 70.0, "g": "Corsi sicurezza"}, {"k": "293379", "n": "Corso di formazione generale lavoratore per la sicurezza", "p": 50.0, "g": "Corsi sicurezza"}, {"k": "293371", "n": "Corso di formazione lavoratori rischio basso", "p": 60.0, "g": "Corsi sicurezza"}, {"k": "293372", "n": "Corso di formazione lavoratori rischio specifico basso", "p": 60.0, "g": "Corsi sicurezza"}, {"k": "293373", "n": "Corso di formazione lavoratori “stress lavoro correlato”", "p": 60.0, "g": "Corsi sicurezza"}, {"k": "293387", "n": "Corso di formazione per A.S.P.P./R.S.P.P. – modulo B comune", "p": 350.0, "g": "Corsi sicurezza"}, {"k": "293370", "n": "Corso di formazione per R.S.P.P. datore di lavoro (modulo comune, rischio basso, medio e alto)", "p": 170.0, "g": "Corsi sicurezza"}, {"k": "293386", "n": "Corso di formazione per R.S.P.P. e A.S.P.P. – modulo A", "p": 145.0, "g": "Corsi sicurezza"}, {"k": "293369", "n": "Corso di formazione per R.S.P.P. – datore di lavoro in assunzione diretta – parte generale", "p": 50.0, "g": "Corsi sicurezza"}, {"k": "293389", "n": "Corso di formazione per R.S.P.P. – modulo C", "p": 280.0, "g": "Corsi sicurezza"}, {"k": "293388", "n": "Corso di formazione per R.S.P.P./A.S.P.P. – modulo B-SP3: sanità residenziale", "p": 230.0, "g": "Corsi sicurezza"}, {"k": "293390", "n": "Corso di formazione per RSPP/ASPP – modulo B-SP1: agricoltura", "p": 175.0, "g": "Corsi sicurezza"}, {"k": "293391", "n": "Corso di formazione per RSPP/ASPP – modulo B-SP1: pesca", "p": 175.0, "g": "Corsi sicurezza"}, {"k": "293392", "n": "Corso di formazione per RSPP/ASPP – modulo B-SP2: cave – costruzioni", "p": 190.0, "g": "Corsi sicurezza"}, {"k": "293393", "n": "Corso di formazione per RSPP/ASPP – modulo B-SP4: chimico – petrolchimico", "p": 190.0, "g": "Corsi sicurezza"}, {"k": "293383", "n": "Corso di formazione per coordinatore dell’esecuzione e della progettazione dei lavori (online)", "p": 250.0, "g": "Corsi sicurezza"}, {"k": "293384", "n": "Corso di formazione per coordinatori per la progettazione e l’esecuzione dei lavori (videoconferenza)", "p": 250.0, "g": "Corsi sicurezza"}, {"k": "293368", "n": "Corso di formazione per datori di lavoro", "p": 60.0, "g": "Corsi sicurezza"}, {"k": "293367", "n": "Corso di formazione per dirigente", "p": 60.0, "g": "Corsi sicurezza"}, {"k": "293375", "n": "Corso di formazione per formatori della sicurezza sui luoghi di lavoro", "p": 150.0, "g": "Corsi sicurezza"}, {"k": "293374", "n": "Corso di formazione per formatori in materia di sicurezza e salute nei luoghi di lavoro", "p": 90.0, "g": "Corsi sicurezza"}, {"k": "293380", "n": "Corso di formazione per l’uso sicuro dei diisocianati", "p": 105.0, "g": "Corsi sicurezza"}, {"k": "293394", "n": "Corso di formazione per preposto", "p": 110.0, "g": "Corsi sicurezza"}, {"k": "293385", "n": "Modulo aggiuntivo “cantieri” per datori di lavoro", "p": 140.0, "g": "Corsi sicurezza"}, {"k": "293399", "n": "HACCP – Alimentaristi categoria A, rischio elevato – Regione Calabria", "p": 40.0, "g": "HACCP"}, {"k": "293398", "n": "HACCP – Alimentaristi categoria B, rischio medio – Regione Calabria", "p": 40.0, "g": "HACCP"}, {"k": "293395", "n": "HACCP – Personale non qualificato (addetti livello di rischio 1)", "p": 40.0, "g": "HACCP"}, {"k": "293397", "n": "HACCP – Personale qualificato della ristorazione (addetti livello di rischio 2)", "p": 40.0, "g": "HACCP"}, {"k": "293396", "n": "HACCP – Responsabile industria alimentare", "p": 80.0, "g": "HACCP"}, {"k": "295354", "n": "Patentino PLE – piattaforme di lavoro mobili elevabili con e senza stabilizzatori", "p": 101.0, "g": "Patentini attrezzature"}, {"k": "295356", "n": "Patentino PLE – piattaforme su stabilizzatori", "p": 83.0, "g": "Patentini attrezzature"}, {"k": "295350", "n": "Patentino carrelli elevatori (muletto) – carrelli industriali semoventi", "p": 150.0, "g": "Patentini attrezzature"}, {"k": "295352", "n": "Patentino carrelli elevatori – industriali, telescopici e rotativi", "p": 151.0, "g": "Patentini attrezzature"}, {"k": "295364", "n": "Patentino escavatori idraulici, caricatori frontali e terne", "p": 174.0, "g": "Patentini attrezzature"}, {"k": "295360", "n": "Patentino gru mobili autocarrate e semoventi", "p": 137.0, "g": "Patentini attrezzature"}, {"k": "295358", "n": "Patentino gru per autocarro", "p": 139.0, "g": "Patentini attrezzature"}, {"k": "295366", "n": "Patentino pompe per calcestruzzo", "p": 158.0, "g": "Patentini attrezzature"}, {"k": "295362", "n": "Patentino trattori agricoli o forestali a ruote", "p": 83.0, "g": "Patentini attrezzature"}, {"k": "293402", "n": "Privacy – Addetti al trattamento dei dati personali (Reg. UE 679/2016) – 4 ore", "p": 60.0, "g": "Privacy"}, {"k": "293401", "n": "Privacy – Addetti al trattamento dei dati personali (Reg. UE 679/2016) – 8 ore", "p": 70.0, "g": "Privacy"}, {"k": "293400", "n": "Privacy – Corso base per responsabile del trattamento dei dati interno all’azienda", "p": 120.0, "g": "Privacy"}, {"k": "293403", "n": "Privacy – Corso per addetto al trattamento dei dati", "p": 70.0, "g": "Privacy"}, {"k": "293404", "n": "Privacy – Responsabile trattamento dati interno all’azienda", "p": 120.0, "g": "Privacy"}],
-"urlInvio":"https://script.google.com/a/macros/pflgroup.org/s/AKfycbzzEmeaBlSyU8bnNh8LIzizdWJsDaCKxS1fg2rVfRJbnYi0lVlxjy-Q3HTRcqX17MNL/exec",
-"uffici":["pflalfieri@pflgroup.org"],
-"servizi":[["dvr","DVR (valutazione dei rischi): lo prepara lo staff tecnico PFL dopo il sopralluogo"],["haccpman","Manuale HACCP (piano di autocontrollo): lo prepara lo staff tecnico PFL dopo il sopralluogo"],["rsppest","RSPP esterno (nomina annuale)"],["mc","Medico competente e visite mediche"],["visite","Visite mediche periodiche dei lavoratori"],["pem","Piano di emergenza ed evacuazione con planimetrie"],["pos","POS per i cantieri"],["duvri","DUVRI per appalti e lavori presso clienti"],["valspec","Valutazioni specifiche (rumore, vibrazioni, chimico, stress)"],["form","Formatore in azienda (corsi nella sede del cliente)"],["scad","Gestione scadenze attestati e visite"]],
-"ccnl":[
- {"k":"edilizia","n":"Edilizia (industria, artigianato, cooperative)","div":["41","42","43","23","08"],"agg_lav":"6 h / 3 anni (CCNL edilizia)","note":["Prima formazione dei nuovi ingressi nel settore: 16 ore prima dell'ingresso in cantiere (anche impiegati tecnici), tramite Scuola Edile / ente unificato (sistema 16 ore MICS).","Aggiornamento lavoratori ogni 3 anni invece di 5.","RLS e RLST: verbale di elezione all'ente unificato/CPT; iscrizione e versamenti Cassa Edile.","Formazione: richiesta di collaborazione all'organismo paritetico edile (Scuola Edile/ESEM-CPT) del territorio."]},
- {"k":"commercio","n":"Commercio e terziario (Confcommercio)","div":["45","46","47","68","69","70","73","74","77","78","79","82","96"],"note":["Se non c'è RLS eletto: RLS territoriale tramite organismo paritetico/ente bilaterale del terziario.","Formazione: richiesta di collaborazione all'organismo paritetico del settore, se presente nel territorio."]},
- {"k":"turismo","n":"Turismo e pubblici esercizi (alberghi, bar, ristoranti)","div":["55","56","79","93"],"note":["Formazione dei nuovi assunti entro 30 giorni (bar, ristoranti e strutture ricettive).","Stagionali: formazione completa anche per contratti brevi; attestati validi in tutta Italia, chiedere quelli già posseduti.","RLS territoriale tramite ente bilaterale del turismo se non c'è RLS eletto."]},
- {"k":"metalmeccanico","n":"Metalmeccanico (industria o artigianato)","div":["24","25","26","27","28","29","30","33"],"note":["RLS eletto nell'ambito delle RSU; ore e aggiornamento come da CCNL.","Artigianato: RLST tramite organismo paritetico dell'artigianato (OPRA/OPTA), con contributo all'ente bilaterale."]},
- {"k":"artigianato","n":"Altri CCNL artigianato (acconciatura, alimentare, legno, ecc.)","div":["10","13","14","15","16","31","32","95","96"],"note":["RLST tramite organismo paritetico dell'artigianato (OPRA/OPTA) e contributo all'ente bilaterale (EBNA/EBRA).","Formazione: richiesta di collaborazione all'organismo paritetico artigiano del territorio."]},
- {"k":"alimentare","n":"Industria alimentare","div":["10","11","12"],"note":["HACCP per gli alimentaristi oltre alla sicurezza.","RLS eletto nell'ambito delle RSU."]},
- {"k":"agricoltura","n":"Agricoltura (operai agricoli e florovivaisti)","div":["01","02","03"],"note":["Lavoratori stagionali fino a 50 giornate l'anno: adempimenti semplificati di formazione e sorveglianza sanitaria (DI 27/3/2013), da verificare caso per caso.","Primo soccorso gruppo A con più di 5 lavoratori a tempo indeterminato.","Formazione: richiesta di collaborazione all'organismo paritetico agricolo, se presente."]},
- {"k":"trasporti","n":"Logistica, trasporto merci e spedizione","div":["49","50","51","52","53"],"note":["Carrellisti: patentino obbligatorio prima dell'uso.","RLS eletto nell'ambito delle RSU o RLST secondo CCNL."]},
- {"k":"multiservizi","n":"Multiservizi e pulizie","div":["81","80"],"note":["Lavoro presso clienti: DUVRI e coordinamento con il committente (art. 26).","Rischio chimico dei detergenti e lavoro in orari notturni o isolati."]},
- {"k":"sanita","n":"Sanità privata, RSA e cooperative sociali","div":["86","87","88"],"note":["Rischio biologico e movimentazione pazienti: sorveglianza sanitaria obbligatoria.","Con più di 50 lavoratori nelle strutture di ricovero il servizio di prevenzione deve essere interno."]},
- {"k":"studi","n":"Studi professionali","div":["69","70","71","72","74","75","86"],"note":["Rischio basso per gli impiegati: formazione specifica anche in e-learning.","RLS territoriale tramite ente bilaterale degli studi professionali se non c'è RLS eletto."]},
- {"k":"altro","n":"Altro CCNL / da verificare","div":[],"note":["Chiedere il codice CNEL del contratto (è in busta paga) e verificare le clausole su sicurezza, RLS ed ente bilaterale."]}
-],
-"fonti":[
- ["D.Lgs. 81/2008 – Testo unico sicurezza (testo vigente)","https://www.ispettorato.gov.it/attivita-studi-e-statistiche/normativa-e-prassi/testo-unico-sicurezza-sul-lavoro/"],
- ["Accordo Stato-Regioni 17/04/2025 (Rep. 59/CSR) – schema dei corsi","https://www.polito.it/sites/default/files/2025-07/ASR%20-%20schema-sinottico.pdf"],
- ["Classi di rischio ATECO – Allegato IV ASR 2025","https://www.anfos.it/sicurezza/settori-ateco/"],
- ["DL 159/2025 convertito in L. 198/2025 – Ministero del Lavoro","https://www.lavoro.gov.it/notizie/pagine/convertito-legge-il-decreto-salute-e-sicurezza-sul-lavoro"],
- ["DL 159/2025: 10 punti per le aziende","https://www.polo626.com/sicurezza-sul-lavoro-10-punti-della-nuova-legge-che-interessano-le-aziende-nel-2026/"],
- ["Legge 11/03/2026 n. 34 (legge PMI) – novità sicurezza","https://www.puntosicuro.it/normativa-C-65/sicurezza-sul-lavoro-cosa-cambia-con-la-legge-sulle-piccole-medie-imprese-AR-26289/"],
- ["DM 2/9/2021 – addetti antincendio (allegati III e IV)","https://www.vigilfuoco.it/sites/default/files/2024-08/allegato%20III%20e%20IV%20del%20DM%202%20set%202021.pdf"],
- ["Sanzioni D.Lgs. 81/08 – importi rivalutati","https://ordex.it/blog/sanzioni-dlgs-8108-tabella-completa-e-aggiornata"]
-]
+ "aggiornato": "06/12/2026",
+ "changelog": [
+  "26/11/2026 – Prima versione: Accordo Stato-Regioni 17/04/2025 (in vigore dal 24/05/2025, transitorio finito a maggio 2026), DL 159/2025 conv. L. 198/2025, L. 34/2026 (legge PMI), DM 1-2-3/9/2021, DM 388/2003, listino shop al 26/11/2026.",
+  "06/12/2026 – Listino shop: 26 nuovi corsi sicurezza e prezzi ribassati (modulo cantieri datori e dirigenti 60 €, diisocianati 40 €, aggiornamento diisocianati 40 €, RSPP modulo A 142 €, B-SP1 pesca 145 €). Catalogo allineato ai corsi sicurezza dello shop."
+ ],
+ "rischio_ore": {
+  "basso": 4,
+  "medio": 8,
+  "alto": 12
+ },
+ "prezzi": {
+  "lav_basso": 99,
+  "lav_medio": 109,
+  "lav_alto": 119,
+  "preposto": 110,
+  "dirigente": 60,
+  "datore": 60,
+  "datore_cantieri": 60,
+  "dl_rspp": 170,
+  "ai1": 170,
+  "ai2": 220,
+  "ai3": 350,
+  "psA": 250,
+  "psBC": 260,
+  "haccp": 40,
+  "diiso": 40,
+  "vdt": 60,
+  "mmc": 60,
+  "stress": 60,
+  "microclima": 60,
+  "blsd": 95,
+  "agg_lav": 70,
+  "agg_prep": 100,
+  "agg_dir": 30,
+  "agg_ai1": 85,
+  "agg_ai2": 110,
+  "agg_ai3": 270,
+  "agg_psA": 125,
+  "agg_psBC": 130,
+  "agg_rls15": 100,
+  "agg_rls50": 100,
+  "agg_rlsOltre": 120,
+  "agg_dl_basso": 50,
+  "agg_dl_medio": 60,
+  "agg_dl_alto": 70,
+  "dirigente_cantieri": 60
+ },
+ "patentini": [
+  {
+   "k": "muletto",
+   "n": "Carrelli elevatori (muletto)",
+   "ore": 12,
+   "p": 150,
+   "agg": 52
+  },
+  {
+   "k": "telescopici",
+   "n": "Carrelli industriali, telescopici e rotativi",
+   "ore": 16,
+   "p": 151,
+   "agg": 52
+  },
+  {
+   "k": "ple",
+   "n": "PLE con e senza stabilizzatori",
+   "ore": 10,
+   "p": 101,
+   "agg": 52
+  },
+  {
+   "k": "ple_stab",
+   "n": "PLE su stabilizzatori",
+   "ore": 8,
+   "p": 83,
+   "agg": 52
+  },
+  {
+   "k": "gru_auto",
+   "n": "Gru per autocarro",
+   "ore": 12,
+   "p": 139,
+   "agg": 63
+  },
+  {
+   "k": "gru_mob",
+   "n": "Gru mobili",
+   "ore": 14,
+   "p": 137,
+   "agg": 52
+  },
+  {
+   "k": "trattori",
+   "n": "Trattori agricoli o forestali a ruote",
+   "ore": 8,
+   "p": 83,
+   "agg": 52
+  },
+  {
+   "k": "escavatori",
+   "n": "Escavatori, caricatori frontali e terne",
+   "ore": 16,
+   "p": 174,
+   "agg": 60
+  },
+  {
+   "k": "pompe",
+   "n": "Pompe per calcestruzzo",
+   "ore": 14,
+   "p": 158,
+   "agg": 60
+  },
+  {
+   "k": "gru_torre",
+   "n": "Gru a torre",
+   "ore": 14,
+   "p": 159,
+   "agg": 63
+  },
+  {
+   "k": "esc_fune",
+   "n": "Escavatori a fune",
+   "ore": 10,
+   "p": 119,
+   "agg": 52
+  },
+  {
+   "k": "autorib",
+   "n": "Autoribaltabili a cingoli",
+   "ore": 10,
+   "p": 119,
+   "agg": 52
+  },
+  {
+   "k": "trattori_cing",
+   "n": "Trattori agricoli o forestali a cingoli",
+   "ore": 8,
+   "p": 83,
+   "agg": 52
+  },
+  {
+   "k": "trattori_rc",
+   "n": "Trattori a ruote e a cingoli",
+   "ore": 13,
+   "p": 155,
+   "agg": 52
+  },
+  {
+   "k": "carroponte",
+   "n": "Carroponte e gru a cavalletto",
+   "ore": 10,
+   "p": 120,
+   "agg": 52
+  },
+  {
+   "k": "cmm",
+   "n": "Carrello movimento merci (CMM)",
+   "ore": 8,
+   "p": 95,
+   "agg": 52
+  },
+  {
+   "k": "falcone",
+   "n": "Gru mobili – modulo falcone",
+   "ore": 8,
+   "p": 95,
+   "agg": 52
+  }
+ ],
+ "sconti_gruppo": [
+  [
+   5,
+   10,
+   5
+  ],
+  [
+   11,
+   20,
+   10
+  ],
+  [
+   21,
+   99999,
+   15
+  ]
+ ],
+ "sanzioni": {
+  "dvr": "Arresto da 3 a 6 mesi o ammenda da 3.559,60 a 9.112,57 €",
+  "rspp": "Arresto da 3 a 6 mesi o ammenda da 3.559,60 a 9.112,57 €",
+  "dvr_incompleto": "Ammenda da 2.847,69 a 5.695,36 € (mancano misure, DPI, programma, mansioni a rischio); da 1.423,83 a 2.847,69 € per altre carenze o aggiornamento tardivo",
+  "formazione": "Arresto da 2 a 4 mesi o ammenda da 1.708,61 a 7.403,96 €; importo raddoppiato se riguarda più di 5 lavoratori, triplicato oltre 10",
+  "mc": "Arresto da 2 a 4 mesi o ammenda da 1.708,61 a 7.403,96 €",
+  "dpi": "Arresto da 2 a 4 mesi o ammenda da 1.708,61 a 7.403,96 €",
+  "rls_inail": "Sanzione amministrativa da 71,19 a 355,96 € per mancata comunicazione del nominativo RLS all'INAIL",
+  "patente": "Lavorare in cantiere senza patente a crediti o con meno di 15 crediti: sanzione minima 12.000 € (dal 2026) ed esclusione dai lavori",
+  "infortuni": "Denuncia di infortunio INAIL omessa o tardiva: sanzione amministrativa da 683,11 a 2.732,46 €"
+ },
+ "catalogo": [
+  {
+   "k": "293428",
+   "n": "Aggiornamento HACCP alimentaristi categoria A e B – Regione Calabria",
+   "p": 40,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293426",
+   "n": "Aggiornamento R.L.S. – aziende con più di 50 lavoratori",
+   "p": 120,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293424",
+   "n": "Aggiornamento R.L.S. – aziende da 1 a 15 lavoratori",
+   "p": 100,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293425",
+   "n": "Aggiornamento R.L.S. – aziende da 15 a 50 lavoratori",
+   "p": 100,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293415",
+   "n": "Aggiornamento R.S.P.P. datore di lavoro – rischio alto",
+   "p": 70,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293416",
+   "n": "Aggiornamento R.S.P.P. datore di lavoro – rischio basso",
+   "p": 50,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293417",
+   "n": "Aggiornamento R.S.P.P. datore di lavoro – rischio medio",
+   "p": 60,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293410",
+   "n": "Aggiornamento addetto al primo soccorso – gruppo A",
+   "p": 125,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293411",
+   "n": "Aggiornamento addetto al primo soccorso – gruppo B-C",
+   "p": 130,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293412",
+   "n": "Aggiornamento addetto antincendio – livello 1",
+   "p": 85,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293413",
+   "n": "Aggiornamento addetto antincendio – livello 2",
+   "p": 110,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293414",
+   "n": "Aggiornamento addetto antincendio – livello 3",
+   "p": 270,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293418",
+   "n": "Aggiornamento dirigenti",
+   "p": 30,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293419",
+   "n": "Aggiornamento formatori sicurezza sul lavoro (aree tematiche 1, 2 e 3)",
+   "p": 80,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293421",
+   "n": "Aggiornamento formazione lavoratori – rischio alto",
+   "p": 70,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293422",
+   "n": "Aggiornamento formazione lavoratori – rischio basso",
+   "p": 70,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293423",
+   "n": "Aggiornamento formazione lavoratori – rischio medio",
+   "p": 70,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "295355",
+   "n": "Aggiornamento patentino PLE – piattaforme di lavoro mobili elevabili con e senza stabilizzatori",
+   "p": 52,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "295357",
+   "n": "Aggiornamento patentino PLE – piattaforme su stabilizzatori",
+   "p": 52,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "295351",
+   "n": "Aggiornamento patentino carrelli elevatori (muletto) – carrelli industriali semoventi",
+   "p": 52,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "295353",
+   "n": "Aggiornamento patentino carrelli elevatori – industriali, telescopici e rotativi",
+   "p": 52,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "295365",
+   "n": "Aggiornamento patentino escavatori idraulici, caricatori frontali e terne",
+   "p": 60,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "295361",
+   "n": "Aggiornamento patentino gru mobili autocarrate e semoventi",
+   "p": 52,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "295359",
+   "n": "Aggiornamento patentino gru per autocarro",
+   "p": 63,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "295367",
+   "n": "Aggiornamento patentino pompe per calcestruzzo",
+   "p": 60,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "295363",
+   "n": "Aggiornamento patentino trattori agricoli o forestali a ruote",
+   "p": 52,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293427",
+   "n": "Aggiornamento preposti",
+   "p": 100,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293420",
+   "n": "Aggiornamento uso sicuro dei diisocianati",
+   "p": 40,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "293405",
+   "n": "Addetto al primo soccorso – gruppo A",
+   "p": 250,
+   "g": "Antincendio, primo soccorso e BLSD"
+  },
+  {
+   "k": "293406",
+   "n": "Addetto al primo soccorso – gruppo B-C",
+   "p": 260,
+   "g": "Antincendio, primo soccorso e BLSD"
+  },
+  {
+   "k": "293407",
+   "n": "Addetto antincendio – livello 1 (ex rischio basso)",
+   "p": 170,
+   "g": "Antincendio, primo soccorso e BLSD"
+  },
+  {
+   "k": "293408",
+   "n": "Addetto antincendio – livello 2 (ex rischio medio)",
+   "p": 220,
+   "g": "Antincendio, primo soccorso e BLSD"
+  },
+  {
+   "k": "293409",
+   "n": "Addetto antincendio – livello 3 (ex rischio alto)",
+   "p": 350,
+   "g": "Antincendio, primo soccorso e BLSD"
+  },
+  {
+   "k": "295420",
+   "n": "BLSD adulto e pediatrico (rianimazione e defibrillatore)",
+   "p": 95,
+   "g": "Antincendio, primo soccorso e BLSD"
+  },
+  {
+   "k": "293377",
+   "n": "Corso di formazione dei lavoratori rischio specifico (microclima)",
+   "p": 60,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293376",
+   "n": "Corso di formazione dei lavoratori rischio specifico (movimentazione manuale dei carichi)",
+   "p": 60,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293378",
+   "n": "Corso di formazione dei lavoratori rischio specifico – addetto al videoterminale",
+   "p": 60,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293381",
+   "n": "Corso di formazione dei lavoratori specifica – settore rischio alto",
+   "p": 80,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293382",
+   "n": "Corso di formazione dei lavoratori specifica – settore rischio medio",
+   "p": 70,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293379",
+   "n": "Corso di formazione generale lavoratore per la sicurezza",
+   "p": 50,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293371",
+   "n": "Corso di formazione lavoratori rischio basso",
+   "p": 60,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293372",
+   "n": "Corso di formazione lavoratori rischio specifico basso",
+   "p": 60,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293373",
+   "n": "Corso di formazione lavoratori “stress lavoro correlato”",
+   "p": 60,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293387",
+   "n": "Corso di formazione per A.S.P.P./R.S.P.P. – modulo B comune",
+   "p": 350,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293370",
+   "n": "Corso di formazione per R.S.P.P. datore di lavoro (modulo comune, rischio basso, medio e alto)",
+   "p": 170,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293386",
+   "n": "Corso di formazione per R.S.P.P. e A.S.P.P. – modulo A",
+   "p": 142,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293369",
+   "n": "Corso di formazione per R.S.P.P. – datore di lavoro in assunzione diretta – parte generale",
+   "p": 50,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293389",
+   "n": "Corso di formazione per R.S.P.P. – modulo C",
+   "p": 280,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293388",
+   "n": "Corso di formazione per R.S.P.P./A.S.P.P. – modulo B-SP3: sanità residenziale",
+   "p": 230,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293390",
+   "n": "Corso di formazione per RSPP/ASPP – modulo B-SP1: agricoltura",
+   "p": 175,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293391",
+   "n": "Corso di formazione per RSPP/ASPP – modulo B-SP1: pesca",
+   "p": 145,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293392",
+   "n": "Corso di formazione per RSPP/ASPP – modulo B-SP2: cave – costruzioni",
+   "p": 190,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293393",
+   "n": "Corso di formazione per RSPP/ASPP – modulo B-SP4: chimico – petrolchimico",
+   "p": 190,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293383",
+   "n": "Corso di formazione per coordinatore dell’esecuzione e della progettazione dei lavori (online)",
+   "p": 250,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293384",
+   "n": "Corso di formazione per coordinatori per la progettazione e l’esecuzione dei lavori (videoconferenza)",
+   "p": 250,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293368",
+   "n": "Corso di formazione per datori di lavoro",
+   "p": 60,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293367",
+   "n": "Corso di formazione per dirigente",
+   "p": 60,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293375",
+   "n": "Corso di formazione per formatori della sicurezza sui luoghi di lavoro",
+   "p": 150,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293374",
+   "n": "Corso di formazione per formatori in materia di sicurezza e salute nei luoghi di lavoro",
+   "p": 90,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293380",
+   "n": "Corso di formazione per l’uso sicuro dei diisocianati",
+   "p": 40,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293394",
+   "n": "Corso di formazione per preposto",
+   "p": 110,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293385",
+   "n": "Modulo aggiuntivo “cantieri” per datori di lavoro",
+   "p": 60,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "293399",
+   "n": "HACCP – Alimentaristi categoria A, rischio elevato – Regione Calabria",
+   "p": 40,
+   "g": "HACCP"
+  },
+  {
+   "k": "293398",
+   "n": "HACCP – Alimentaristi categoria B, rischio medio – Regione Calabria",
+   "p": 40,
+   "g": "HACCP"
+  },
+  {
+   "k": "293395",
+   "n": "HACCP – Personale non qualificato (addetti livello di rischio 1)",
+   "p": 40,
+   "g": "HACCP"
+  },
+  {
+   "k": "293397",
+   "n": "HACCP – Personale qualificato della ristorazione (addetti livello di rischio 2)",
+   "p": 40,
+   "g": "HACCP"
+  },
+  {
+   "k": "293396",
+   "n": "HACCP – Responsabile industria alimentare",
+   "p": 80,
+   "g": "HACCP"
+  },
+  {
+   "k": "295354",
+   "n": "Patentino PLE – piattaforme di lavoro mobili elevabili con e senza stabilizzatori",
+   "p": 101,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "295356",
+   "n": "Patentino PLE – piattaforme su stabilizzatori",
+   "p": 83,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "295350",
+   "n": "Patentino carrelli elevatori (muletto) – carrelli industriali semoventi",
+   "p": 150,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "295352",
+   "n": "Patentino carrelli elevatori – industriali, telescopici e rotativi",
+   "p": 151,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "295364",
+   "n": "Patentino escavatori idraulici, caricatori frontali e terne",
+   "p": 174,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "295360",
+   "n": "Patentino gru mobili autocarrate e semoventi",
+   "p": 137,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "295358",
+   "n": "Patentino gru per autocarro",
+   "p": 139,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "295366",
+   "n": "Patentino pompe per calcestruzzo",
+   "p": 158,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "295362",
+   "n": "Patentino trattori agricoli o forestali a ruote",
+   "p": 83,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "293402",
+   "n": "Privacy – Addetti al trattamento dei dati personali (Reg. UE 679/2016) – 4 ore",
+   "p": 60,
+   "g": "Privacy"
+  },
+  {
+   "k": "293401",
+   "n": "Privacy – Addetti al trattamento dei dati personali (Reg. UE 679/2016) – 8 ore",
+   "p": 70,
+   "g": "Privacy"
+  },
+  {
+   "k": "293400",
+   "n": "Privacy – Corso base per responsabile del trattamento dei dati interno all’azienda",
+   "p": 120,
+   "g": "Privacy"
+  },
+  {
+   "k": "293403",
+   "n": "Privacy – Corso per addetto al trattamento dei dati",
+   "p": 70,
+   "g": "Privacy"
+  },
+  {
+   "k": "293404",
+   "n": "Privacy – Responsabile trattamento dati interno all’azienda",
+   "p": 120,
+   "g": "Privacy"
+  },
+  {
+   "k": "296334",
+   "n": "Corso transpallet e commissionatori",
+   "p": 60,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "296333",
+   "n": "Corso trabattelli e scale portatili",
+   "p": 60,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "296332",
+   "n": "Corso addetto all'imbracatura dei carichi",
+   "p": 95,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "296331",
+   "n": "Corso motosega e decespugliatore",
+   "p": 95,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "296330",
+   "n": "Aggiornamento ambienti sospetti di inquinamento o confinati",
+   "p": 60,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "296329",
+   "n": "Lavori su funi – sistemi di accesso e posizionamento",
+   "p": 385,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "296328",
+   "n": "Aggiornamento ponteggi – lavoratori e preposti",
+   "p": 60,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "296327",
+   "n": "Gru mobili – modulo aggiuntivo falcone",
+   "p": 95,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "296326",
+   "n": "Aggiornamento carroponte, gru a cavalletto e CMM",
+   "p": 52,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "296325",
+   "n": "Corso conduzione carrello movimento merci (CMM)",
+   "p": 95,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "296324",
+   "n": "Corso carroponte e gru a cavalletto",
+   "p": 120,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "296323",
+   "n": "Patentino trattori agricoli o forestali a ruote e a cingoli",
+   "p": 155,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "296322",
+   "n": "Patentino trattori agricoli o forestali a cingoli",
+   "p": 83,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "296321",
+   "n": "Preposto con funzione di sorvegliante di cantiere",
+   "p": 90,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "296320",
+   "n": "Aggiornamento segnaletica stradale – lavoratori e preposti",
+   "p": 70,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "296319",
+   "n": "Lavoratori segnaletica stradale – attività in presenza di traffico veicolare",
+   "p": 74,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "296318",
+   "n": "Preposti segnaletica stradale – attività in presenza di traffico veicolare",
+   "p": 145,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "296317",
+   "n": "Formazione specifica aggiuntiva lavoratori sui rischi – 2 ore",
+   "p": 40,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "296316",
+   "n": "Formazione specifica aggiuntiva lavoratori sui rischi – 4 ore",
+   "p": 60,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "296315",
+   "n": "Corso di formazione in cyber security",
+   "p": 40,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "296314",
+   "n": "Corso di formazione whistleblowing",
+   "p": 60,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "296313",
+   "n": "Corso lavoratori esposti ai rischi dell'amianto",
+   "p": 95,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "296312",
+   "n": "Formazione lavoratori generale e specifica – personale scolastico (rischio medio)",
+   "p": 100,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "296311",
+   "n": "Corso di formazione per delegati del datore di lavoro",
+   "p": 190,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "296310",
+   "n": "Aggiornamento coordinatore per la progettazione e l'esecuzione dei lavori (CSP/CSE) – 40 ore",
+   "p": 150,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "296309",
+   "n": "Modulo aggiuntivo “cantieri” per dirigenti",
+   "p": 60,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "295655",
+   "n": "Ponteggi: montaggio, smontaggio e trasformazione – lavoratori e preposti",
+   "p": 290,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "295653",
+   "n": "Aggiornamento patentino gru a torre",
+   "p": 63,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "295651",
+   "n": "Patentino gru a torre (rotazione in basso e in alto)",
+   "p": 159,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "295649",
+   "n": "Aggiornamento patentino escavatori a fune",
+   "p": 52,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "295646",
+   "n": "Patentino escavatori a fune",
+   "p": 119,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "295643",
+   "n": "Aggiornamento patentino autoribaltabili a cingoli",
+   "p": 52,
+   "g": "Aggiornamenti"
+  },
+  {
+   "k": "295642",
+   "n": "Corso di formazione per R.L.S. – rappresentante dei lavoratori per la sicurezza (32 ore)",
+   "p": 274,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "295640",
+   "n": "Patentino autoribaltabili a cingoli",
+   "p": 119,
+   "g": "Patentini attrezzature"
+  },
+  {
+   "k": "295634",
+   "n": "Corso rischio elettrico PES – PAV – PEI (norma CEI 11-27)",
+   "p": 151,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "295625",
+   "n": "Corso lavori in quota e DPI anticaduta di terza categoria",
+   "p": 115,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "295621",
+   "n": "Corso ambienti sospetti di inquinamento o confinati (DPR 177/2011)",
+   "p": 159,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "295601",
+   "n": "Corso merci pericolose (ADR) – trasporto e movimentazione",
+   "p": 70,
+   "g": "Corsi sicurezza"
+  },
+  {
+   "k": "295599",
+   "n": "Corso Cyber-risk – tecniche di attacco e come tutelarsi",
+   "p": 50,
+   "g": "Corsi sicurezza"
+  }
+ ],
+ "urlInvio": "https://script.google.com/a/macros/pflgroup.org/s/AKfycbzzEmeaBlSyU8bnNh8LIzizdWJsDaCKxS1fg2rVfRJbnYi0lVlxjy-Q3HTRcqX17MNL/exec",
+ "uffici": [
+  "pflalfieri@pflgroup.org"
+ ],
+ "servizi": [
+  [
+   "dvr",
+   "DVR (valutazione dei rischi): lo prepara lo staff tecnico PFL dopo il sopralluogo"
+  ],
+  [
+   "haccpman",
+   "Manuale HACCP (piano di autocontrollo): lo prepara lo staff tecnico PFL dopo il sopralluogo"
+  ],
+  [
+   "rsppest",
+   "RSPP esterno (nomina annuale)"
+  ],
+  [
+   "mc",
+   "Medico competente e visite mediche"
+  ],
+  [
+   "visite",
+   "Visite mediche periodiche dei lavoratori"
+  ],
+  [
+   "pem",
+   "Piano di emergenza ed evacuazione con planimetrie"
+  ],
+  [
+   "pos",
+   "POS per i cantieri"
+  ],
+  [
+   "duvri",
+   "DUVRI per appalti e lavori presso clienti"
+  ],
+  [
+   "valspec",
+   "Valutazioni specifiche (rumore, vibrazioni, chimico, stress)"
+  ],
+  [
+   "form",
+   "Formatore in azienda (corsi nella sede del cliente)"
+  ],
+  [
+   "scad",
+   "Gestione scadenze attestati e visite"
+  ]
+ ],
+ "ccnl": [
+  {
+   "k": "edilizia",
+   "n": "Edilizia (industria, artigianato, cooperative)",
+   "div": [
+    "41",
+    "42",
+    "43",
+    "23",
+    "08"
+   ],
+   "agg_lav": "6 h / 3 anni (CCNL edilizia)",
+   "note": [
+    "Prima formazione dei nuovi ingressi nel settore: 16 ore prima dell'ingresso in cantiere (anche impiegati tecnici), tramite Scuola Edile / ente unificato (sistema 16 ore MICS).",
+    "Aggiornamento lavoratori ogni 3 anni invece di 5.",
+    "RLS e RLST: verbale di elezione all'ente unificato/CPT; iscrizione e versamenti Cassa Edile.",
+    "Formazione: richiesta di collaborazione all'organismo paritetico edile (Scuola Edile/ESEM-CPT) del territorio."
+   ]
+  },
+  {
+   "k": "commercio",
+   "n": "Commercio e terziario (Confcommercio)",
+   "div": [
+    "45",
+    "46",
+    "47",
+    "68",
+    "69",
+    "70",
+    "73",
+    "74",
+    "77",
+    "78",
+    "79",
+    "82",
+    "96"
+   ],
+   "note": [
+    "Se non c'è RLS eletto: RLS territoriale tramite organismo paritetico/ente bilaterale del terziario.",
+    "Formazione: richiesta di collaborazione all'organismo paritetico del settore, se presente nel territorio."
+   ]
+  },
+  {
+   "k": "turismo",
+   "n": "Turismo e pubblici esercizi (alberghi, bar, ristoranti)",
+   "div": [
+    "55",
+    "56",
+    "79",
+    "93"
+   ],
+   "note": [
+    "Formazione dei nuovi assunti entro 30 giorni (bar, ristoranti e strutture ricettive).",
+    "Stagionali: formazione completa anche per contratti brevi; attestati validi in tutta Italia, chiedere quelli già posseduti.",
+    "RLS territoriale tramite ente bilaterale del turismo se non c'è RLS eletto."
+   ]
+  },
+  {
+   "k": "metalmeccanico",
+   "n": "Metalmeccanico (industria o artigianato)",
+   "div": [
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "33"
+   ],
+   "note": [
+    "RLS eletto nell'ambito delle RSU; ore e aggiornamento come da CCNL.",
+    "Artigianato: RLST tramite organismo paritetico dell'artigianato (OPRA/OPTA), con contributo all'ente bilaterale."
+   ]
+  },
+  {
+   "k": "artigianato",
+   "n": "Altri CCNL artigianato (acconciatura, alimentare, legno, ecc.)",
+   "div": [
+    "10",
+    "13",
+    "14",
+    "15",
+    "16",
+    "31",
+    "32",
+    "95",
+    "96"
+   ],
+   "note": [
+    "RLST tramite organismo paritetico dell'artigianato (OPRA/OPTA) e contributo all'ente bilaterale (EBNA/EBRA).",
+    "Formazione: richiesta di collaborazione all'organismo paritetico artigiano del territorio."
+   ]
+  },
+  {
+   "k": "alimentare",
+   "n": "Industria alimentare",
+   "div": [
+    "10",
+    "11",
+    "12"
+   ],
+   "note": [
+    "HACCP per gli alimentaristi oltre alla sicurezza.",
+    "RLS eletto nell'ambito delle RSU."
+   ]
+  },
+  {
+   "k": "agricoltura",
+   "n": "Agricoltura (operai agricoli e florovivaisti)",
+   "div": [
+    "01",
+    "02",
+    "03"
+   ],
+   "note": [
+    "Lavoratori stagionali fino a 50 giornate l'anno: adempimenti semplificati di formazione e sorveglianza sanitaria (DI 27/3/2013), da verificare caso per caso.",
+    "Primo soccorso gruppo A con più di 5 lavoratori a tempo indeterminato.",
+    "Formazione: richiesta di collaborazione all'organismo paritetico agricolo, se presente."
+   ]
+  },
+  {
+   "k": "trasporti",
+   "n": "Logistica, trasporto merci e spedizione",
+   "div": [
+    "49",
+    "50",
+    "51",
+    "52",
+    "53"
+   ],
+   "note": [
+    "Carrellisti: patentino obbligatorio prima dell'uso.",
+    "RLS eletto nell'ambito delle RSU o RLST secondo CCNL."
+   ]
+  },
+  {
+   "k": "multiservizi",
+   "n": "Multiservizi e pulizie",
+   "div": [
+    "81",
+    "80"
+   ],
+   "note": [
+    "Lavoro presso clienti: DUVRI e coordinamento con il committente (art. 26).",
+    "Rischio chimico dei detergenti e lavoro in orari notturni o isolati."
+   ]
+  },
+  {
+   "k": "sanita",
+   "n": "Sanità privata, RSA e cooperative sociali",
+   "div": [
+    "86",
+    "87",
+    "88"
+   ],
+   "note": [
+    "Rischio biologico e movimentazione pazienti: sorveglianza sanitaria obbligatoria.",
+    "Con più di 50 lavoratori nelle strutture di ricovero il servizio di prevenzione deve essere interno."
+   ]
+  },
+  {
+   "k": "studi",
+   "n": "Studi professionali",
+   "div": [
+    "69",
+    "70",
+    "71",
+    "72",
+    "74",
+    "75",
+    "86"
+   ],
+   "note": [
+    "Rischio basso per gli impiegati: formazione specifica anche in e-learning.",
+    "RLS territoriale tramite ente bilaterale degli studi professionali se non c'è RLS eletto."
+   ]
+  },
+  {
+   "k": "altro",
+   "n": "Altro CCNL / da verificare",
+   "div": [],
+   "note": [
+    "Chiedere il codice CNEL del contratto (è in busta paga) e verificare le clausole su sicurezza, RLS ed ente bilaterale."
+   ]
+  }
+ ],
+ "fonti": [
+  [
+   "D.Lgs. 81/2008 – Testo unico sicurezza (testo vigente)",
+   "https://www.ispettorato.gov.it/attivita-studi-e-statistiche/normativa-e-prassi/testo-unico-sicurezza-sul-lavoro/"
+  ],
+  [
+   "Accordo Stato-Regioni 17/04/2025 (Rep. 59/CSR) – schema dei corsi",
+   "https://www.polito.it/sites/default/files/2025-07/ASR%20-%20schema-sinottico.pdf"
+  ],
+  [
+   "Classi di rischio ATECO – Allegato IV ASR 2025",
+   "https://www.anfos.it/sicurezza/settori-ateco/"
+  ],
+  [
+   "DL 159/2025 convertito in L. 198/2025 – Ministero del Lavoro",
+   "https://www.lavoro.gov.it/notizie/pagine/convertito-legge-il-decreto-salute-e-sicurezza-sul-lavoro"
+  ],
+  [
+   "DL 159/2025: 10 punti per le aziende",
+   "https://www.polo626.com/sicurezza-sul-lavoro-10-punti-della-nuova-legge-che-interessano-le-aziende-nel-2026/"
+  ],
+  [
+   "Legge 11/03/2026 n. 34 (legge PMI) – novità sicurezza",
+   "https://www.puntosicuro.it/normativa-C-65/sicurezza-sul-lavoro-cosa-cambia-con-la-legge-sulle-piccole-medie-imprese-AR-26289/"
+  ],
+  [
+   "DM 2/9/2021 – addetti antincendio (allegati III e IV)",
+   "https://www.vigilfuoco.it/sites/default/files/2024-08/allegato%20III%20e%20IV%20del%20DM%202%20set%202021.pdf"
+  ],
+  [
+   "Sanzioni D.Lgs. 81/08 – importi rivalutati",
+   "https://ordex.it/blog/sanzioni-dlgs-8108-tabella-completa-e-aggiornata"
+  ]
+ ]
 }
 </script>
 
@@ -441,9 +1567,9 @@ function calc(divChanged){
  if(nL+nT>0)r('lav',`Formazione lavoratori (generale + specifica rischio ${risk})`,nT?'Lavoratori e tirocinanti':'Tutti i lavoratori',nL+nT,4+oreSpec,(CC&&CC.agg_lav)||'6 h / 5 anni',risk==='basso'?'aula, video, e-learning':'aula o videoconferenza',P['lav_'+risk]);
  if(nP>0)r('prep','Preposto','Preposti',nP,12,'6 h / 2 anni','aula o videoconferenza',P.preposto);
  if(nD>0)r('dir','Dirigente','Dirigenti',nD,12,'6 h / 5 anni','anche e-learning',P.dirigente);
- if(nD>0&&cant)r('dircant','Modulo cantieri per dirigenti','Dirigenti',nD,6,'—','aula o video',null,'su preventivo');
+ if(nD>0&&cant)r('dircant','Modulo cantieri per dirigenti','Dirigenti',nD,6,'6 h / 5 anni','e-learning',P.dirigente_cantieri);
  r('dl','Datore di lavoro (entro maggio 2027)','Datore di lavoro',1,16,'6 h / 5 anni','anche e-learning',P.datore);
- if(cant)r('dlcant','Modulo cantieri per datore di lavoro','Datore di lavoro',1,6,'6 h / 5 anni','aula o video',P.datore_cantieri);
+ if(cant)r('dlcant','Modulo cantieri per datore di lavoro','Datore di lavoro',1,6,'6 h / 5 anni','e-learning',P.datore_cantieri);
  if(dlRspp){r('dlrspp','RSPP datore di lavoro – modulo comune','Datore di lavoro',1,8,'8 h / 5 anni','aula o videoconferenza',P.dl_rspp);
   const mt=dn<=2?['agricoltura',16]:dn===3?['pesca',12]:(dn>=41&&dn<=43)?['costruzioni',16]:(dn===19||dn===20)?['chimico-petrolchimico',16]:null;
   if(mt)r('dlmt',`RSPP datore – modulo tecnico ${mt[0]}`,'Datore di lavoro',1,mt[1],'—','aula o videoconferenza',null,'su preventivo')}
