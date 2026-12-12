@@ -269,6 +269,7 @@ footer a{color:inherit}
 {
  "aggiornato": "08/12/2026",
  "changelog": [
+    "12/12/2026: DVR con sopralluogo 299/419/599/799 e manuale HACCP 299/419/649 (più bassi dei concorrenti con tecnico).",
     "12/12/2026: pacchetti lavoratori coerenti: medio 89, alto 99 (meno dei corsi singoli).",
     "12/12/2026: preposto 12 ore in videoconferenza a 129 (Accordo 2025).",
     "12/12/2026: prezzi più bassi d'Italia: generale 25, specifica basso 29, lavoratori basso 45 (pacchetto), medio 95, alto 115, aggiornamento lavoratori 45, RSPP datore 129, aggiornamento preposti 85.",
@@ -1652,8 +1653,8 @@ function calc(divChanged){
  SV.length=0;SVALL.filter(v=>v.on).forEach(v=>SV.push([v.k,v.n,1]));(window.__mrExtraSV?window.__mrExtraSV():[]).forEach(x=>SV.push(x));
  /* LISTINO_SERVIZI_9DIC: prezzi servizi decisi da Panella (IVA esente, maggiorati del 22%); medico PFL solo in Calabria; rumore, vibrazioni, SCIA ed estintori a cura dell'azienda */
  {const cal=window.__calabria?window.__calabria():null;const codes=[String(s.ateco||s.div||''),...String(s.atecoAltri||'').split(/[,;\s]+/)];
-  const pDVR=nL<=5?310:nL<=10?430:nL<=15?610:nL<=30?860:null;
-  const pH=codes.some(c=>/^(10|11)/.test(c))?740:codes.some(c=>/^56\.?3/.test(c))?370:490;
+  const pDVR=nL<=5?299:nL<=10?419:nL<=15?599:nL<=30?799:null;
+  const pH=codes.some(c=>/^(10|11)/.test(c))?649:codes.some(c=>/^56\.?3/.test(c))?299:419;
   const PR={dvr:pDVR==null?null:(s.dvrEs==='vecchio'?Math.round(pDVR/2/5)*5:pDVR),haccpman:pH,pem:370,pos:190,duvri:190,rsppest:980};
   const LB={dvr:s.dvrEs==='vecchio'?'Aggiornamento del DVR (staff tecnico PFL, dopo il sopralluogo)':'DVR – Documento di Valutazione dei Rischi (staff tecnico PFL, dopo il sopralluogo)',haccpman:'Manuale HACCP – piano di autocontrollo (staff tecnico PFL)',pem:'Piano di emergenza ed evacuazione con planimetrie',pos:'POS – Piano Operativo di Sicurezza (per cantiere)',duvri:'DUVRI – appalti e lavori presso clienti',rsppest:'RSPP esterno (incarico annuale, solo dove il datore non può svolgerlo)'};
   const keep=[];
